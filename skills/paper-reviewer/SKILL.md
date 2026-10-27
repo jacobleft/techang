@@ -21,26 +21,36 @@ Give a concise overview of the manuscript:
 
 ### 2. Main Assessment
 
-Give a high-level, professional assessment across these seven dimensions. Use the **Abstract**, **Introduction**, and **Citations** as primary lenses while checking the evidence throughout the manuscript:
+Give a high-level, professional assessment across seven core dimensions (Relevance, Completeness, Clarity, Correctness, Novelty, Contribution, and Limitations). Structure the assessment with a clear rhetorical cadence:
 
-- **Relevance**: Does the work address a significant and timely problem, and is its scope appropriate for the target venue?
-- **Completeness**: Is the study cohesive and complete? Are its claims supported by the methods and results?
-- **Clarity**: Is the exposition clear, professional, and easy to follow?
-- **Correctness**: Are the technical derivations, experimental design, and reported data sound?
-- **Novelty**: What is new, and is it distinguished clearly from prior work?
-- **Contribution**: What capability or knowledge does the work add to the field?
-- **Limitations**: Are constraints, failure modes, and boundaries of the findings acknowledged?
+1. **Motivation & Relevance**: Acknowledge the significance, timeliness, and scope of the research problem relative to the venue.
+2. **Decisive Technical Pivot**: Turn decisively to overarching technical flaws, unproven claims, structural limitations, or methodological gaps (e.g., descriptive catalogs vs. critical synthesis, narrow benchmarks vs. field-wide selection claims).
+3. **Core Reservations**: Synthesize primary concerns regarding mathematical rigor, mechanical fidelity, unvalidated assumptions, or reproducibility.
+4. **Recommendation & Transition**: Conclude with a clear recommendation (e.g., rejection, major revision) and a natural transition to the point-by-point comments.
 
-Keep this section abstract; reserve line-level details for the point-by-point comments unless they are critical to the overall assessment. Maintain a constructive, objective, and professional tone. If recommending rejection, give the authors a clear path to success where possible.
+Keep this section high-level; reserve specific line-level details for the point-by-point comments. Avoid meta-commentary, preaching, or citing journal submission guidelines/URLs in author-facing comments.
 
 ### 3. Point-by-Point Comments
 
-List specific technical or presentation issues. Refer to relevant sections, lines, equations, figures, or tables. Check citations and bibliography for numbering or cross-reference errors, duplicate entries, missing fields, and citation groups that are listed without explaining their relevance. Assess figure and table legibility, labels, units, scaling, error bars, and statistical integrity where applicable. Use a numbered list, without subheadings inside this section.
+List specific technical and presentation issues using a clean, numbered list (`1.`, `2.`, `3.`):
+
+- **No bolded headings or category tags**: Do **NOT** use bold headers, imperative labels, or category prefixes (e.g., do not write `1. **Methodology:** ...` or `1. **Develop a comparative argument:** ...`).
+- **Normal declarative opening sentence**: Every item must begin directly with a complete, normal declarative sentence that clearly states the specific technical flaw, limitation, ambiguity, or discrepancy.
+- **Evidence-grounded body**: Follow the opening sentence immediately with concrete technical evidence citing specific sections, equations, figures, tables, lines, or parameters.
+- **Actionable remedy**: Conclude with clear, constructive technical guidance, required qualifications, or corrections.
+- **Rigorous checks**:
+  - *Mathematics & mechanics*: Verify dimensional consistency, projector properties under regularization, conservation vs. geometric preservation, and constitutive assumptions.
+  - *Verification vs. validation*: Distinguish algorithmic convergence/cross-solver agreement from experimental validation against physical hardware.
+  - *Reproducibility*: Flag missing simulation parameters, boundary conditions, solver settings, or closed-source implementations.
+  - *Figures & tables*: Check readability at print scale (8–12 pt), panel-specific captions, and separation of demonstrated results from speculative roadmaps.
+  - *Bibliography*: Check for recency bias, incomplete fields (e.g., "N/A-N/A", missing pages), and mismatched citations.
 
 ### 4. Confidential Note to Editor (Optional)
 
-Give the editor a brief recommendation (for example, Accept, Minor Revision, Major Revision, or Reject) and the core reasoning behind it. Keep confidential editorial comments separate from author-facing comments.
+Provide the editor with a clear recommendation and concise justification:
 
+- **Recommendation**: Explicit decision (e.g., `**Recommendation:** Reject in its current form`, `**Recommendation:** Major Revision`).
+- **Reasoning**: A direct, high-level summary of the critical technical and methodological factors determining the recommendation (`**Reasoning:** ...`).
 ## Resources
 
 - [references/guide.md](references/guide.md): Detailed criteria for each assessment dimension.

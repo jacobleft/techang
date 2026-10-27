@@ -66,3 +66,28 @@
 - **Level 2 (Sources)**:
   - **Discussion**: Does it critically discuss constraints of the hardware, experiments, or simulation?
   - **Future Work**: Are proposed next steps grounded in the limitations identified?
+
+---
+
+## Reviewer Writing Style & Phrasing Conventions
+
+### Tone and Voice
+
+- **Direct and Diagnostic**: State what is technically wrong, unverified, or ambiguous immediately. Avoid passive hedging, bureaucratic filler, or empty praise.
+- **Evidence-Grounded**: Ground every critique in specific mathematical equations, lines, figures, tables, physical assumptions, or missing parameters.
+- **Constructive but Uncompromising**: Clearly distinguish fatal flaws from minor presentation defects. State what evidence or qualification is required to substantiate the claims.
+- **No Meta-Commentary**: Never include reviewer instructions, prompts, or raw URLs to journal guidelines in author-facing comments.
+
+### Comment Formatting Guidelines
+
+- **No Bold Headings or Tags**: Do **NOT** use bold headers, topic labels, or category prefixes (e.g., avoid `1. **Methodology:** ...` or `1. **Develop a comparative framework:** ...`).
+- **Normal Declarative Opening Sentence**: Every numbered comment must start with a complete, normal declarative sentence identifying the specific flaw or limitation directly (e.g., *"1. The simulation environment is a 'black box' in the current manuscript."*, *"2. The mathematical formulation of the null-space projector accompanying Equation (24) is incorrect when damping is applied."*).
+- **Follow-up Evidence**: Immediately provide the technical reasoning, counter-examples, governing mechanics, or missing variables.
+- **Actionable Remedy**: State explicitly whether the authors must provide additional experiments, derive the proof, tone down overclaims, or qualify conclusions.
+
+### Critical Technical Checks
+
+- **Verification vs. Validation**: Cross-solver agreement, mesh refinement, and circular-arc checks establish *numerical verification* of the code; they do **not** establish *physical validation* against hardware.
+- **Mathematical & Projection Rigor**: Check operations such as pseudoinverses, damping/regularization (which breaks exact null-space projection), Lie-group updates (which preserve configuration manifolds but do not guarantee energy/momentum conservation), and positive-definiteness claims on non-square matrices.
+- **Nondimensional & Parametric Scaling**: Ensure nondimensional thresholds include all competing physical effects (e.g., actuation-to-bending stiffness ratio $\tau r L / EI$, aspect ratios, combined load vectors) rather than isolated load sweeps.
+- **Visual Standards**: Check that font sizes in figures remain legible at final print dimensions (8–12 pt), captions describe every subpanel and symbol, and conceptual roadmaps are not depicted as established progressions.
