@@ -23,6 +23,7 @@ npx skills add jacobleft/techang --list
 | `latex-optimizer/` | `latex-optimizer` | AI-friendly LaTeX compilation optimization with detection scripts and fallback tiers. |
 | `latex-sentence-per-line/` | `latex-sentence-per-line` | One-sentence-per-line formatter workflow for prose-oriented LaTeX files. |
 | `ocr-tiered/` | `ocr-tiered` | Tiered OCR comparison workflow for local images and PDFs. |
+| `paper-reviewer/` | `paper-reviewer` | Structured, technically rigorous, and constructive peer review for research manuscripts. |
 
 ## Layout expectation
 

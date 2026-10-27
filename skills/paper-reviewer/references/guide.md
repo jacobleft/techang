@@ -1,0 +1,68 @@
+# Review Criteria Guide: Two-Level Evaluation
+
+## 1. Relevance
+
+*Goal: Determine if the problem is worth solving.*
+
+- **Level 1 (Evaluation)**: Is the problem significant and timely? Is the scope appropriate for the target journal or conference?
+- **Level 2 (Sources)**:
+  - **Abstract**: Is it engaging? Does it immediately state why the topic matters?
+  - **Introduction**: Does it clearly motivate the research and state its broader impact on the field?
+
+## 2. Completeness
+
+*Goal: Ensure the research is a finished, cohesive study.*
+
+- **Level 1 (Evaluation)**: Are all claims supported by data? Are essential parts of the research missing?
+- **Level 2 (Sources)**:
+  - **Proposed Method**: Is it fully described?
+  - **Verification**: Are simulations or experiments sufficiently thorough?
+  - **Appendix/Reproducibility**: Are the parameters needed to replicate the work present?
+
+## 3. Clarity
+
+*Goal: Assess how well information is communicated.*
+
+- **Level 1 (Evaluation)**: Is the exposition professional and easy to follow? Is the language professional and free of grammatical errors?
+- **Level 2 (Sources)**:
+  - **Abstract**: Is it concise (for example, under 250 words when appropriate), representative, and precise?
+  - **Introduction**: Does it clarify the lineage of the research and where this work fits?
+  - **Figures and Tables**: Are they legible, well-captioned, and labeled with units?
+  - **Citations**: Are citations correctly numbered and referenced? Are there duplicate entries or missing fields such as journal names or years? Are groups of citations explained rather than stacked without context?
+
+## 4. Correctness
+
+*Goal: Verify technical and scientific integrity.*
+
+- **Level 1 (Evaluation)**: Are there flaws in the mathematics, physics, or experimental design? Are findings statistically significant where claimed?
+- **Level 2 (Sources)**:
+  - **Equations**: Check dimensional consistency and logical flow.
+  - **Simulation**: Are parameters, such as friction and contact models, realistic and documented?
+  - **Hardware/Experiments**: Are results from the physical prototype consistent with the theory?
+
+## 5. Novelty
+
+*Goal: Identify the unique new contribution.*
+
+- **Level 1 (Evaluation)**: Is this a genuine advancement or a minor repetition of prior work?
+- **Level 2 (Sources)**:
+  - **Introduction**: Does it explicitly identify a research gap?
+  - **Citations**: Does it distinguish this work from its cited precursors? Are citations relevant and explained?
+
+## 6. Contribution
+
+*Goal: Measure the impact of the research.*
+
+- **Level 1 (Evaluation)**: What new capability or knowledge does the work add to the field?
+- **Level 2 (Sources)**:
+  - **Results**: Are key outcomes quantifiable and significant?
+  - **Conclusions**: Do they match the initial claims in the Abstract?
+
+## 7. Limitations
+
+*Goal: Assess scientific honesty and failure modes.*
+
+- **Level 1 (Evaluation)**: Do the authors acknowledge where the work fails and the boundaries of the design?
+- **Level 2 (Sources)**:
+  - **Discussion**: Does it critically discuss constraints of the hardware, experiments, or simulation?
+  - **Future Work**: Are proposed next steps grounded in the limitations identified?
