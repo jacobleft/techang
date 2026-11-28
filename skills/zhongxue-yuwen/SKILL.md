@@ -1,7 +1,7 @@
 ---
 name: zhongxue-yuwen
 description: Analyze & compose formal writing via 中学语文 methods.
-version: 1.4.0
+version: 1.5.0
 author: Hermes Agent
 license: MIT
 metadata:
@@ -33,6 +33,7 @@ metadata:
 - 报告与成稿从台账**综合**而来，不凭印象直写；每个判断括注编号（如 P3S2、F2）作证。
 - 小任务（只问一段/一句/一个手法）用轻量模式，只登记相关层级。
 - 每元素一行，不跳句；编号规则、合并例外、两阶段流程见 references/sentence-ledger.md。
+- **一份台账、一处记录**：台账文件 = 导航头 + 本体 + 对照表（可选）；每个元素只在台账本体有一条完整记录，导航与外部对照只放编号与链接。**禁止另建 catalog 索引文件**，防止两份清单漂移。
 
 ## 分析原则（读）
 
