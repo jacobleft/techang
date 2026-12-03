@@ -1,0 +1,102 @@
+\documentclass[10pt]{article}
+\usepackage{amsmath, amssymb}
+\newtheorem{definition}{Definition}
+\newtheorem{property}{Property}
+
+\title{A Compact Spring--Mass Demonstration Rig}
+\author{Demo Authors}
+\date{2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We describe a compact spring--mass demonstration rig used to exercise structured manuscript analysis.
+The rig couples a mass carriage with two interchangeable springs and a height-adjustable anchor rail.
+We report its static displacement curve and a simple identification procedure, and we show that two spring configurations share one parametrization.
+\end{abstract}
+
+\section{Introduction}
+Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.
+
+Compact rigs matter because they make the abstract parameters of a model directly measurable.
+Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.
+
+This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves.
+
+\section{Methods}
+
+\subsection{Geometry}
+The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$.
+
+The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$.
+\begin{equation}
+F(x) = k_1 x + k_2 (h - x), \qquad x \in [0, h] \label{eq:spring}
+\end{equation}
+
+Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions.
+
+\subsection{Dynamics}
+Under quasi-static loading the carriage settles where the net force vanishes.
+
+\begin{align}
+x^* &= \frac{k_2}{k_1 + k_2} h, \label{eq:settle}\\
+F^* &= \frac{k_1 k_2}{k_1 + k_2} h. \label{eq:settle-force}
+\end{align}
+
+\begin{definition}
+The \emph{settle point} of the rig is the unique carriage position satisfying \eqref{eq:settle}. \label{def:settle}
+\end{definition}
+
+\begin{property}
+Every anchor height $h \in [h_{\min}, h_{\max}]$ admits exactly one settle point. \label{prop:unique}
+\end{property}
+
+\begin{algorithm}
+\caption{Settle-point identification}
+\begin{algorithmic}
+\STATE Set the anchor height $h$ and read the carriage scale. \label{step:read}
+\STATE Compute $x^*$ from \eqref{eq:settle}. \label{step:compute}
+\STATE Return $(x^*, F^*)$. \label{step:return}
+\end{algorithmic}
+\end{algorithm}
+
+\section{Results}
+
+Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.45\textwidth]{demo-panel-a.png}
+\includegraphics[width=0.45\textwidth]{demo-panel-b.png}
+\caption{The demonstration rig. Left: low-anchor configuration. Right: high-anchor configuration.}
+\label{fig:rig}
+\end{figure}
+
+The static displacement curve was measured for both configurations.
+
+\begin{table}
+\centering
+\begin{tabular}{lcc}
+\hline
+Configuration & $x^*$ (cm) & $F^*$ (N) \\
+\hline
+Low anchor & 4.2 & 0.83 \\
+High anchor & 7.1 & 1.42 \\
+\hline
+\end{tabular}
+\caption{Measured settle points and forces for the two anchor configurations.}
+\label{tab:metrics}
+\end{table}
+
+Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}.
+
+\section{Conclusion}
+The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading.
+
+Future work replaces the linear springs with nonlinear elements to probe hysteresis.
+
+\bibliographystyle{plain}
+\bibliography{reference}
+
+\end{document}

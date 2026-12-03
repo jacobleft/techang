@@ -141,6 +141,8 @@
 
 **工具化不是可选项**：凡把台账作为持久工件维护（论文、书稿、项目文档），即以"规范数据 + 生成视图 + 同步工具"取代纯手工 Markdown——概念、层级与字段不变，只升级存储与维护方式。纯手写 Markdown 只允许在项目尚未配备工具的起步阶段或一次性轻量登记，工具一旦就位立即迁移；轻量模式（不建持久台账的小任务）不受影响。
 
+本技能自带实现：**scripts/ledger.py**（同步工具，基于参考实现通用化）、**scripts/ledger.md**（用法文档）、**assets/demo**（覆盖全部记录种类的示例手稿：正文/小节/段落/句子/图+子图/式+组件/表/算法+步骤/定义/性质/引文+出现点/批注/优先级）、**scripts/test_ledger.py**（行为测试：结构、别名、渲染确定性、注释型编辑、源漂移与影响传播、ambiguous/unmatched 检测、bind/review 工作流、校验器拒绝项、first/last 缺省规则、迁移往返无损）。运行 `python3 scripts/test_ledger.py` 全绿即实现与规范一致。规则要点：
+
 1. **规范数据是唯一可编辑源**：用 TOML/JSON 等结构化格式保存四级记录与分析字段（reading / writing_plan / draft_audit）。人与 agent 只改规范数据，不手写坐标，不编辑生成的视图。
 2. **生成视图不入库**：凡存在规范数据，生成的 Markdown 视图必须 gitignore——不提交、不手改；需要时即时生成。理由：派生物入库必与源漂移、并制造合并噪声（缓存同理，如 `.ledger-cache/`）。
 3. **选择器取代行号**：每条记录存源选择器（规范化文本片段、label、citekey、首尾边界、上下文），同步时由工具解析为当前坐标，并按保守状态机标记：current / moved / changed / ambiguous / unmatched / parent_unresolved / needs_review。

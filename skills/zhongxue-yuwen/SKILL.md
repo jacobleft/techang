@@ -1,7 +1,7 @@
 ---
 name: zhongxue-yuwen
 description: Analyze & compose formal writing via 中学语文 methods.
-version: 1.7.2
+version: 1.8.0
 author: Hermes Agent
 license: MIT
 metadata:
@@ -34,7 +34,7 @@ metadata:
 - 小任务（只问一段/一句/一个手法）用轻量模式，只登记相关层级。
 - 每元素一行，不跳句；编号规则、合并例外、两阶段流程见 references/sentence-ledger.md。
 - **一份台账、一处记录**：台账文件 = 导航头 + 本体 + 对照表（可选）；每个元素只在台账本体有一条完整记录，导航与外部对照只放编号与链接。**禁止另建 catalog 索引文件**，防止两份清单漂移。
-- **工具即标准**：凡把台账作为持久工件维护，即以规范数据（TOML/JSON）为唯一可编辑源 + 同步工具（选择器代坐标、漂移标记不改判）；生成的 Markdown 视图一律 gitignore 不入库，需要时即时生成。纯手写 Markdown 仅限无工具的起步阶段。见 references/sentence-ledger.md 第五节。
+- **工具即标准**：凡把台账作为持久工件维护，即以规范数据（TOML/JSON）为唯一可编辑源 + 同步工具（选择器代坐标、漂移标记不改判）；生成的 Markdown 视图一律 gitignore 不入库，需要时即时生成。纯手写 Markdown 仅限无工具的起步阶段。本技能自带实现与测试：scripts/ledger.py（同步工具）、scripts/ledger.md（用法）、assets/demo（覆盖全部记录种类的示例手稿）、scripts/test_ledger.py（行为测试）。见 references/sentence-ledger.md 第五节。
 
 ## 分析原则（读）
 
