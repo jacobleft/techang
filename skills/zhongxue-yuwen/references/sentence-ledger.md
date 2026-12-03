@@ -136,3 +136,16 @@
 - 角色词表、手法词表 → references/reading-modern.md（文体知识速查、十四种分析任务）。
 - 结构框架（起承转合、引议联结、八股章法、英文篇章纪律）→ references/formal-writing-discipline.md 第一节、references/writing.md 第五节。
 - 立意与任务四问 → references/writing.md 第一、三节。
+
+## 五、工具化台账（可选实现）
+
+Markdown 台账在大型、长寿命文档（论文、书稿）上手工维护成本高：坐标更新与表格编辑耗费大量时间。允许用"规范数据 + 生成视图 + 同步工具"替代纯手工 Markdown——**概念、层级与字段不变，只升级存储与维护方式**：
+
+1. **规范数据是唯一可编辑源**：用 TOML/JSON 等结构化格式保存四级记录与分析字段（reading / writing_plan / draft_audit）。人与 agent 只改规范数据，不手写坐标，不编辑生成的视图。
+2. **生成视图只读**：Markdown 视图由工具从规范数据生成，带 generated 标记（如 GitHub linguist-generated）；冲突时重跑生成，绝不手改。
+3. **选择器取代行号**：每条记录存源选择器（规范化文本片段、label、citekey、首尾边界、上下文），同步时由工具解析为当前坐标，并按保守状态机标记：current / moved / changed / ambiguous / unmatched / parent_unresolved / needs_review。
+4. **漂移不改判**：源文本变动只标记状态、展示当前文本，绝不静默改写人工分析；模糊匹配经显式 bind 重绑、review 确认后归档。
+5. **针对性查询**：show / list --parent / impact（父链+引用链）代替通读整本台账；校验器保证"每个记录恰好出现一次、内部链接不断"。
+6. **视图新鲜度进 CI**：check 命令（校验+视图新鲜度）纳入 CI 或 pre-commit，防止规范数据与视图漂移。
+
+小型一次性任务仍用纯 Markdown 台账——不引入工具开销。
