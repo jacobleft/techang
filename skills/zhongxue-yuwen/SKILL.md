@@ -1,7 +1,7 @@
 ---
 name: zhongxue-yuwen
 description: Analyze & compose formal writing via 中学语文 methods.
-version: 1.7.0
+version: 1.7.1
 author: Hermes Agent
 license: MIT
 metadata:
