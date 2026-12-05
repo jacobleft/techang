@@ -73,17 +73,18 @@
 
 ### Tone and Voice
 
+- **Short Sentences & Oral Cadence**: Write like an engineer speaking plainly to a colleague across a desk. Use short, punchy sentences and active verbs. Cut verbosity, bloated passive clauses, and academic fluff.
 - **Direct and Diagnostic**: State what is technically wrong, unverified, or ambiguous immediately. Avoid passive hedging, bureaucratic filler, or empty praise.
 - **Evidence-Grounded**: Ground every critique in specific mathematical equations, lines, figures, tables, physical assumptions, or missing parameters.
+- **Concise Main Assessment**: Keep the Main Assessment brief. Summarize the high-level conceptual concerns in one or two short sentences; never dump detailed technical points early, as they belong in the numbered comments below.
 - **Constructive but Uncompromising**: Clearly distinguish fatal flaws from minor presentation defects. State what evidence or qualification is required to substantiate the claims.
 - **No Meta-Commentary**: Never include reviewer instructions, prompts, or raw URLs to journal guidelines in author-facing comments.
-
 ### Comment Formatting Guidelines
 
 - **No Bold Headings or Tags**: Do **NOT** use bold headers, topic labels, or category prefixes (e.g., avoid `1. **Methodology:** ...` or `1. **Develop a comparative framework:** ...`).
-- **Normal Declarative Opening Sentence**: Every numbered comment must start with a complete, normal declarative sentence identifying the specific flaw or limitation directly (e.g., *"1. The simulation environment is a 'black box' in the current manuscript."*, *"2. The mathematical formulation of the null-space projector accompanying Equation (24) is incorrect when damping is applied."*).
+- **Problem-First Negative Assessment**: Every numbered comment must open with a direct, negative statement identifying the specific technical defect, flaw, or limitation (e.g., *"1. The simulation environment is a 'black box' in the current manuscript."*, *"2. The mathematical formulation of the null-space projector accompanying Equation (24) is incorrect when damping is applied."*). Never open with "The authors should...", "Clarify X", or "The manuscript needs to...".
 - **Follow-up Evidence**: Immediately provide the technical reasoning, counter-examples, governing mechanics, or missing variables.
-- **Actionable Remedy**: State explicitly whether the authors must provide additional experiments, derive the proof, tone down overclaims, or qualify conclusions.
+- **Actionable Remedy at the End**: State what needs to be done (additional experiments, formal proofs, toned-down claims, or qualifications) strictly at the end of the comment.
 
 ### Critical Technical Checks
 

@@ -18,11 +18,11 @@
 
 ## Point-by-Point Comments
 
-1. [Normal opening sentence stating the specific technical defect, limitation, or discrepancy directly, citing relevant sections, equations, or figures without bold headings or category tags. Follow immediately with concrete technical evidence, parameters, or counter-examples, and state the required correction or qualification.]
+1. [Open with a direct negative assessment identifying the specific technical defect, flaw, or limitation, citing relevant sections, equations, or figures without bold headings or category tags. Follow with concrete technical evidence and counter-examples. Conclude at the end with what needs to be done (actionable remedy, required qualification, or correction).]
 
-2. [Normal opening sentence stating the next technical issue directly. Follow with specific evidence, analysis of assumptions, and concrete recommendations.]
+2. [Open with a direct negative assessment for the next technical issue. Follow with specific evidence, analysis of assumptions, and conclude with the required remedy.]
 
-3. [Normal opening sentence addressing presentation, figure legibility, or bibliographic issues directly.]
+3. [Open with a direct negative assessment for presentation, figure legibility, or bibliographic issues, concluding with the necessary corrections.]
 
 ## Confidential Note to Editor
 

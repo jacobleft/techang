@@ -21,23 +21,21 @@ Give a concise overview of the manuscript:
 
 ### 2. Main Assessment
 
-Give a high-level, professional assessment across seven core dimensions (Relevance, Completeness, Clarity, Correctness, Novelty, Contribution, and Limitations). Structure the assessment with a clear rhetorical cadence:
+Give a concise, high-level assessment with short sentences and an oral, conversational tone:
 
-1. **Motivation & Relevance**: Acknowledge the significance, timeliness, and scope of the research problem relative to the venue.
-2. **Decisive Technical Pivot**: Turn decisively to overarching technical flaws, unproven claims, structural limitations, or methodological gaps (e.g., descriptive catalogs vs. critical synthesis, narrow benchmarks vs. field-wide selection claims).
-3. **Core Reservations**: Synthesize primary concerns regarding mathematical rigor, mechanical fidelity, unvalidated assumptions, or reproducibility.
-4. **Recommendation & Transition**: Conclude with a clear recommendation (e.g., rejection, major revision) and a natural transition to the point-by-point comments.
+1. **Motivation & Relevance**: Acknowledge the problem's timeliness and venue fit in one or two sentences.
+2. **Structural & Conceptual Issues**: State the main reservations (e.g., cataloging past results instead of critical synthesis, overclaiming unification, narrow benchmarks) in one or two brief sentences. Do not dump technical details here—details belong in the comments below.
+3. **Recommendation & Transition**: Conclude with a clear recommendation (e.g., rejection, major revision) and transition to the point-by-point comments.
 
-Keep this section high-level; reserve specific line-level details for the point-by-point comments. Avoid meta-commentary, preaching, or citing journal submission guidelines/URLs in author-facing comments.
-
+Keep language direct, natural, and free of filler, lecturing, or guideline links.
 ### 3. Point-by-Point Comments
 
 List specific technical and presentation issues using a clean, numbered list (`1.`, `2.`, `3.`):
 
 - **No bolded headings or category tags**: Do **NOT** use bold headers, imperative labels, or category prefixes (e.g., do not write `1. **Methodology:** ...` or `1. **Develop a comparative argument:** ...`).
-- **Normal declarative opening sentence**: Every item must begin directly with a complete, normal declarative sentence that clearly states the specific technical flaw, limitation, ambiguity, or discrepancy.
+- **Problem-first opening sentence**: Every item must begin directly with a plain declarative sentence identifying the specific flaw, limitation, or discrepancy as a negative assessment. Never start with "The authors should...", "Clarify X", or "The manuscript needs to...".
 - **Evidence-grounded body**: Follow the opening sentence immediately with concrete technical evidence citing specific sections, equations, figures, tables, lines, or parameters.
-- **Actionable remedy**: Conclude with clear, constructive technical guidance, required qualifications, or corrections.
+- **Actionable remedy at the end**: Conclude the comment with clear, constructive guidance on what needs to be done, required qualifications, or corrections.
 - **Rigorous checks**:
   - *Mathematics & mechanics*: Verify dimensional consistency, projector properties under regularization, conservation vs. geometric preservation, and constitutive assumptions.
   - *Verification vs. validation*: Distinguish algorithmic convergence/cross-solver agreement from experimental validation against physical hardware.
