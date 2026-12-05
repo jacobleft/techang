@@ -1,0 +1,2087 @@
+schema_version = 1
+manuscript = 'main.tex'
+
+[view]
+file = 'main.tex.ledger.md'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+# Demo reading ledger
+
+The IDs describe the current active demo manuscript. PxxSyy denotes a sentence unit; DL:Pxx-yy a comment in the transcription.
+
+## Navigation
+
+- [Section records](#section-ledger) · [Paragraph records](#paragraph-ledger) · [Sentence records](#sentence-ledger)
+- [Figures](#figure-ledger) · [Equations](#equation-ledger) · [Tables](#table-ledger) · [Citations](#citation-ledger) · [DL comment crosswalk](#dl-comment-crosswalk)
+
+## Scope and reading framework
+
+This ledger registers 6 section nodes, 12 prose paragraphs, and 16 sentence/continuation units. They also register 1 figures, 2 figure panels, 2 numbered equation blocks, one algorithm with 3 declarations/steps, 1 properties, 1 definition, 2 front-matter records, 2 cited works, and 2 individual work-citation occurrences. There is one table record.
+
+Each item has one full record. Sentence service-point links refer to the paragraph record instead of repeating its explanation.
+
+'''
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Front-matter ledger
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_1'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Section ledger
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_2'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Paragraph ledger
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_3'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P1
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_4'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P2
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_5'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P3
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_6'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P4
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_7'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P5
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_8'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P6
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_9'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P7
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_10'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P8
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_11'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P9
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_12'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P10
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_13'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P11
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_14'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Sentences in P12
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_15'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Figure ledger
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_16'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Panels of F1
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_17'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Equation ledger
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_18'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Components of E2
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_19'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Table ledger
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_20'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Algorithm ledger
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_21'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+#### Steps of A1
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_22'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Formal-statement ledger
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_23'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Citation ledger
+
+Each cited work keeps its C# navigation ID here; each occurrence links to the sentence analysis.
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_24'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+### Every citation occurrence
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_25'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## DL comment crosswalk
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_26'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Synthesis from the ledger
+
+1. Content: a compact spring–mass rig with one shared parametrization (P4S1; P11S1).
+2. Structure: motivation → model → evidence → recap (S1–S4).
+3. Language: concrete parameter definitions carry the model (P5; P6).
+
+'''
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+## Priority rows
+
+'''
+
+[[view.blocks]]
+kind = 'table'
+table = 'table_27'
+
+[[view.blocks]]
+kind = 'text'
+text = '''
+These priority rows track remaining demo issues. The [DL crosswalk](#dl-comment-crosswalk) links each comment to its targets.
+'''
+
+[[view.tables]]
+id = 'table_1'
+kind = 'front_matter'
+columns = ['ID', 'Source', 'Content', 'Role / contribution']
+header = '''
+| ID | Source | Content | Role / contribution |
+'''
+separator = '''
+| --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'display.source', 'reading.content', 'reading.role_contribution']
+records = ['m1', 'm2']
+
+[[view.tables]]
+id = 'table_2'
+kind = 'section'
+columns = ['ID', 'Title / content', 'Role', 'Extent / emphasis', 'Relation to the whole']
+header = '''
+| ID | Title / content | Role | Extent / emphasis | Relation to the whole |
+'''
+separator = '''
+| --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.title_content', 'reading.role', 'display.extent_emphasis', 'reading.relation_to_the_whole']
+records = ['s0', 's1', 's2', 's2.1', 's3', 's4']
+
+[[view.tables]]
+id = 'table_3'
+kind = 'paragraph'
+columns = ['ID / section / source', 'Meaning', 'Role', 'Topic sentence', 'Connection from preceding paragraph', 'Service point']
+header = '''
+| ID / section / source | Meaning | Role | Topic sentence | Connection from preceding paragraph | Service point |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.meaning', 'reading.role', 'reading.topic_sentence', 'reading.connection_from_preceding_paragraph', 'reading.service_point']
+records = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8', 'p9', 'p10', 'p11', 'p12']
+
+[[view.tables]]
+id = 'table_4'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p1s1', 'p1s2', 'p1s3']
+
+[[view.tables]]
+id = 'table_5'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p2s1']
+
+[[view.tables]]
+id = 'table_6'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p3s1', 'p3s2']
+
+[[view.tables]]
+id = 'table_7'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p4s1']
+
+[[view.tables]]
+id = 'table_8'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p5s1']
+
+[[view.tables]]
+id = 'table_9'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p6s1', 'p6s2']
+
+[[view.tables]]
+id = 'table_10'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p7s1']
+
+[[view.tables]]
+id = 'table_11'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p8s1']
+
+[[view.tables]]
+id = 'table_12'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p9s1']
+
+[[view.tables]]
+id = 'table_13'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p10s1']
+
+[[view.tables]]
+id = 'table_14'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p11s1']
+
+[[view.tables]]
+id = 'table_15'
+kind = 'sentence'
+columns = ['ID / source / position', 'Current wording / equation markers', 'Meaning', 'Role / method', 'Sentence relation', 'Service point', 'Check']
+header = '''
+| ID / source / position | Current wording / equation markers | Meaning | Role / method | Sentence relation | Service point | Check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.current_wording_equation_markers', 'reading.meaning', 'reading.role_method', 'reading.sentence_relation', 'reading.service_point', 'reading.check']
+records = ['p12s1']
+
+[[view.tables]]
+id = 'table_16'
+kind = 'figure'
+columns = ['ID / source / section', 'Original caption / assets', 'Meaning / type', 'Role', 'Introduced or explicitly cited by', 'Evaluation']
+header = '''
+| ID / source / section | Original caption / assets | Meaning / type | Role | Introduced or explicitly cited by | Evaluation |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.original_caption_assets', 'reading.meaning_type', 'reading.role', 'reading.introduced_or_explicitly_cited_by', 'reading.evaluation']
+records = ['f1']
+
+[[view.tables]]
+id = 'table_17'
+kind = 'panel'
+columns = ['ID', 'Panel wording', 'Role', 'Parent record']
+header = '''
+| ID | Panel wording | Role | Parent record |
+'''
+separator = '''
+| --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.panel_wording', 'reading.role', 'reading.parent_record']
+records = ['f1a', 'f1b']
+
+[[view.tables]]
+id = 'table_18'
+kind = 'equation'
+columns = ['ID / source / label', 'Meaning', 'Role', 'Symbol introduction / definition timing', 'Introduced / explicitly referenced by', 'Service point check']
+header = '''
+| ID / source / label | Meaning | Role | Symbol introduction / definition timing | Introduced / explicitly referenced by | Service point check |
+'''
+separator = '''
+| --- | --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.meaning', 'reading.role', 'reading.symbol_introduction_definition_timing', 'reading.introduced_explicitly_referenced_by', 'reading.service_point_check']
+records = ['e1', 'e2']
+
+[[view.tables]]
+id = 'table_19'
+kind = 'component'
+columns = ['ID', 'Context', 'Parent record']
+header = '''
+| ID | Context | Parent record |
+'''
+separator = '''
+| --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.context', 'reading.parent_record']
+records = ['ec1']
+
+[[view.tables]]
+id = 'table_20'
+kind = 'table'
+columns = ['ID / source / label', 'Content', 'Structure', 'Role', 'Evaluation']
+header = '''
+| ID / source / label | Content | Structure | Role | Evaluation |
+'''
+separator = '''
+| --- | --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.content', 'reading.structure', 'reading.role', 'reading.evaluation']
+records = ['t1']
+
+[[view.tables]]
+id = 'table_21'
+kind = 'algorithm'
+columns = ['ID / source', 'Textual check', 'Role', 'Evaluation']
+header = '''
+| ID / source | Textual check | Role | Evaluation |
+'''
+separator = '''
+| --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.textual_check', 'reading.role', 'reading.evaluation']
+records = ['a1']
+
+[[view.tables]]
+id = 'table_22'
+kind = 'algorithm_step'
+columns = ['ID / source', 'Command / original instruction', 'Meaning', 'Parent check']
+header = '''
+| ID / source | Command / original instruction | Meaning | Parent check |
+'''
+separator = '''
+| --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.command_original_instruction', 'reading.meaning', 'reading.parent_check']
+records = ['a1l1', 'a1l2', 'a1l3']
+
+[[view.tables]]
+id = 'table_23'
+kind = 'formal'
+columns = ['ID / source / label', 'Original statement', 'Role / prose owner', 'Evaluation']
+header = '''
+| ID / source / label | Original statement | Role / prose owner | Evaluation |
+'''
+separator = '''
+| --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.original_statement', 'reading.role_prose_owner', 'reading.evaluation']
+records = ['d1', 'r1']
+
+[[view.tables]]
+id = 'table_24'
+kind = 'citation'
+columns = ['ID', 'Source citekey', 'Identity status', 'Occurrence records']
+header = '''
+| ID | Source citekey | Identity status | Occurrence records |
+'''
+separator = '''
+| --- | --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.source_citekey', 'reading.identity_status', 'reading.occurrence_records']
+records = ['c1', 'c2']
+
+[[view.tables]]
+id = 'table_25'
+kind = 'citation_occurrence'
+columns = ['Occurrence', 'Work record', 'Sentence record / source']
+header = '''
+| Occurrence | Work record | Sentence record / source |
+'''
+separator = '''
+| --- | --- | --- |
+'''
+bindings = ['display.identity', 'reading.work_record', 'reading.sentence_record_source']
+records = ['co1', 'co2']
+
+[[view.tables]]
+id = 'table_26'
+kind = 'annotation'
+columns = ['Original DL comment', 'Current manuscript records']
+header = '''
+| Original DL comment | Current manuscript records |
+'''
+separator = '''
+| --- | --- |
+'''
+bindings = ['reading.original_dl_comment', 'reading.current_manuscript_records']
+records = ['DL:P01-01']
+
+[[view.tables]]
+id = 'table_27'
+kind = 'priority'
+columns = ['Priority', 'Ledger evidence', 'Work to do']
+header = '''
+| Priority | Ledger evidence | Work to do |
+'''
+separator = '''
+| --- | --- | --- |
+'''
+bindings = ['reading.priority', 'reading.ledger_evidence', 'reading.work_to_do']
+records = ['priority:language_and_presentation']
+
+[[records]]
+id = 'm1'
+kind = 'front_matter'
+aliases = []
+
+[records.reading]
+content = 'Title: A Compact Spring–Mass Demonstration Rig'
+role_contribution = 'Names the demonstration rig.'
+
+[records.display]
+identity = '{{anchors}}M1'
+source = '{{source:0}}'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\title{A Compact Spring--Mass Demonstration Rig}'
+first = '\title{A Compact Spring--Mass Demonstration Rig}'
+last = '\title{A Compact Spring--Mass Demonstration Rig}'
+before = '] { article } \usepackage { amsmath , amssymb } \newtheorem { definition } { Definition } \newtheorem { property } { Property }'
+after = '\author { Demo Authors } \date { 2026 } \begin { document } \maketitle \begin { abstract } We describe a compact spring -'
+
+[[records]]
+id = 'm2'
+kind = 'front_matter'
+aliases = []
+
+[records.reading]
+content = 'Author branch: Demo Authors'
+role_contribution = 'Marks the demo authorship.'
+
+[records.display]
+identity = '{{anchors}}M2'
+source = '{{source:0}}'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\author{Demo Authors}'
+first = '\author{Demo Authors}'
+last = '\author{Demo Authors}'
+before = '{ definition } { Definition } \newtheorem { property } { Property } \title { A Compact Spring - - Mass Demonstration Rig }'
+after = '\date { 2026 } \begin { document } \maketitle \begin { abstract } We describe a compact spring - - mass demonstration rig used'
+
+[[records]]
+id = 's0'
+kind = 'section'
+aliases = []
+
+[records.reading]
+title_content = 'Abstract: Summarize the rig, model, procedure, and result.'
+role = 'overview'
+relation_to_the_whole = 'Compresses S1–S4.'
+
+[records.reading.original_word_estimate]
+words = 53
+percentage = '11.2'
+
+[records.display]
+identity = '{{anchors}}S0'
+extent_emphasis = '{{source_range:0}}; {{words}} prose words ({{percentage}}%)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\begin{abstract} We describe a compact spring--mass demonstration rig used to exercise structured manuscript analysis. The rig couples a mass carriage with two interchangeable springs and a height-adjustable anchor rail. We report its static displacement curve and a simple identification procedure, and we show that two spring configurations share one parametrization. \end{abstract}'
+first = '\begin{abstract}'
+last = '\end{abstract}'
+before = '{ A Compact Spring - - Mass Demonstration Rig } \author { Demo Authors } \date { 2026 } \begin { document } \maketitle'
+after = '\section { Introduction } Demonstration rigs compress a physical principle into a bench - top object \cite { smith 2020 demo } . Compact'
+
+[[records]]
+id = 's1'
+kind = 'section'
+aliases = []
+
+[records.reading]
+title_content = 'Introduction: Position compact rigs and the routing analogy.'
+role = 'motivation and thesis / 起'
+relation_to_the_whole = 'Frames the methods and results.'
+
+[records.reading.original_word_estimate]
+words = 62
+percentage = '13.1'
+
+[records.display]
+identity = '{{anchors}}S1'
+extent_emphasis = '{{source_range:0}}; {{words}} prose words ({{percentage}}%)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\section{Introduction} Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}. Compact rigs matter because they make the abstract parameters of a model directly measurable. Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}. This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves. \section{Methods}'
+first = '\section{Introduction}'
+last = '\section{Methods}'
+before = 'static displacement curve and a simple identification procedure , and we show that two spring configurations share one parametrization . \end { abstract }'
+after = '\subsection { Geometry } The rig consists of a carriage of mass $ m $ , two springs of stiffness $ k _ 1'
+
+[[records]]
+id = 's2'
+kind = 'section'
+aliases = []
+
+[records.reading]
+title_content = 'Methods: Specify geometry and quasi-static dynamics.'
+role = 'method foundation / 承'
+relation_to_the_whole = 'Supplies the model used in S3.'
+
+[records.reading.original_word_estimate]
+words = 161
+percentage = '34.0'
+
+[records.display]
+identity = '{{anchors}}S2'
+extent_emphasis = '{{source_range:0}}; {{words}} prose words ({{percentage}}%)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\section{Methods} \subsection{Geometry} The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$. The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$. \begin{equation} F(x) = k_1 x + k_2 (h - x), \qquad x \in [0, h] \label{eq:spring} \end{equation} Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions. \subsection{Dynamics} Under quasi-static loading the carriage settles where the net force vanishes. \begin{align} x^* &= \frac{k_2}{k_1 + k_2} h, \label{eq:settle}\\ F^* &= \frac{k_1 k_2}{k_1 + k_2} h. \label{eq:settle-force} \end{align} \begin{definition} The \emph{settle point} of the rig is the unique carriage position satisfying \eqref{eq:settle}. \label{def:settle} \end{definition} \begin{property} Every anchor height $h \in [h_{\min}, h_{\max}]$ admits exactly one settle point. \label{prop:unique} \end{property} \begin{algorithm} \caption{Settle-point identification} \begin{algorithmic} \STATE Set the anchor height $h$ and read the carriage scale. \label{step:read} \STATE Compute $x^*$ from \eqref{eq:settle}. \label{step:compute} \STATE Return $(x^*, F^*)$. \label{step:return} \end{algorithmic} \end{algorithm} \section{Results}'
+first = '\section{Methods}'
+last = '\section{Results}'
+before = '2021 rig } . This paper contributes a compact rig , its static model , an identification procedure , and measured displacement curves .'
+after = 'Figure \ref { fig : rig } shows the assembled rig with its two exchangeable panels . \begin { figure } \centering \includegraphics ['
+label = 'step:return'
+
+[[records]]
+id = 's2.1'
+kind = 'section'
+aliases = []
+parent = 's2'
+
+[records.reading]
+title_content = 'Geometry: Define rig components and the restoring force.'
+role = 'kinematic setup'
+relation_to_the_whole = 'Provides E1 used in S2.2.'
+
+[records.reading.original_word_estimate]
+words = 65
+percentage = '13.7'
+
+[records.display]
+identity = '{{anchors}}S2.1'
+extent_emphasis = '{{source_range:0}}; {{words}} prose words ({{percentage}}%)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\subsection{Geometry} The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$. The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$. \begin{equation} F(x) = k_1 x + k_2 (h - x), \qquad x \in [0, h] \label{eq:spring} \end{equation} Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions. \subsection{Dynamics}'
+first = '\subsection{Geometry}'
+last = '\subsection{Dynamics}'
+before = 'This paper contributes a compact rig , its static model , an identification procedure , and measured displacement curves . \section { Methods }'
+after = 'Under quasi - static loading the carriage settles where the net force vanishes . \begin { align } x ^ * & = \frac'
+label = 'eq:spring'
+
+[[records]]
+id = 's3'
+kind = 'section'
+aliases = []
+
+[records.reading]
+title_content = 'Results: Report panels, measured curves, and settle points.'
+role = 'evidence / 合'
+relation_to_the_whole = 'Tests the parametrization claim in S4.'
+
+[records.reading.original_word_estimate]
+words = 97
+percentage = '20.5'
+
+[records.display]
+identity = '{{anchors}}S3'
+extent_emphasis = '{{source_range:0}}; {{words}} prose words ({{percentage}}%)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\section{Results} Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels. \begin{figure} \centering \includegraphics[width=0.45\textwidth]{demo-panel-a.png} \includegraphics[width=0.45\textwidth]{demo-panel-b.png} \caption{The demonstration rig. Left: low-anchor configuration. Right: high-anchor configuration.} \label{fig:rig} \end{figure} The static displacement curve was measured for both configurations. \begin{table} \centering \begin{tabular}{lcc} \hline Configuration & $x^*$ (cm) & $F^*$ (N) \\ \hline Low anchor & 4.2 & 0.83 \\ High anchor & 7.1 & 1.42 \\ \hline \end{tabular} \caption{Measured settle points and forces for the two anchor configurations.} \label{tab:metrics} \end{table} Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}. \section{Conclusion}'
+first = '\section{Results}'
+last = '\section{Conclusion}'
+before = 'x ^ * , F ^ * ) $ . \label { step : return } \end { algorithmic } \end { algorithm }'
+after = 'The compact rig demonstrates that two spring configurations share one parametrization , and the identification procedure recovers it from a single scale reading .'
+label = 'tab:metrics'
+
+[[records]]
+id = 's4'
+kind = 'section'
+aliases = []
+
+[records.reading]
+title_content = 'Conclusion: Recap shared parametrization and next steps.'
+role = 'conclusion / 合'
+relation_to_the_whole = 'Returns to the motivation in S1.'
+
+[records.reading.original_word_estimate]
+words = 36
+percentage = '7.6'
+
+[records.display]
+identity = '{{anchors}}S4'
+extent_emphasis = '{{source_range:0}}; {{words}} prose words ({{percentage}}%)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\section{Conclusion} The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading. Future work replaces the linear springs with nonlinear elements to probe hysteresis. \bibliographystyle{plain}'
+first = '\section{Conclusion}'
+last = '\bibliographystyle{plain}'
+before = '- anchor configuration doubles neither the settle point nor the force ; the ratio follows \eqref { eq : settle - force } .'
+after = '\bibliography { reference } \end { document }'
+
+[[records]]
+id = 'p1'
+kind = 'paragraph'
+aliases = []
+parent = 's0'
+section = 's0'
+
+[records.reading]
+meaning = 'Summarize rig, procedure, and shared parametrization.'
+role = 'overview'
+topic_sentence = 'P1S3 (later in paragraph)'
+connection_from_preceding_paragraph = 'Opens the abstract.'
+service_point = 'State the complete contribution in miniature.'
+
+[records.display]
+identity = '{{anchors}}P1; S0; {{source:0}}; [sentences](#sentences-in-p1)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'We describe a compact spring--mass demonstration rig used to exercise structured manuscript analysis. The rig couples a mass carriage with two interchangeable springs and a height-adjustable anchor rail. We report its static displacement curve and a simple identification procedure, and we show that two spring configurations share one parametrization.'
+first = 'We describe a compact spring--mass demonstration rig used to exercise structured manuscript analysis.'
+last = 'We report its static displacement curve and a simple identification procedure, and we show that two spring configurations share one parametrization.'
+before = '- - Mass Demonstration Rig } \author { Demo Authors } \date { 2026 } \begin { document } \maketitle \begin { abstract }'
+after = '\end { abstract } \section { Introduction } Demonstration rigs compress a physical principle into a bench - top object \cite { smith 2020'
+
+[[records]]
+id = 'p2'
+kind = 'paragraph'
+aliases = []
+parent = 's1'
+section = 's1'
+
+[records.reading]
+meaning = 'Position demonstration rigs as compressed physical principles.'
+role = 'background'
+topic_sentence = 'P2S1 (only unit)'
+connection_from_preceding_paragraph = 'Opens the introduction.'
+service_point = 'Establish the demonstration context.'
+
+[records.display]
+identity = '{{anchors}}P2; S1; {{source:0}}; [sentences](#sentences-in-p2)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+first = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+last = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+before = 'a simple identification procedure , and we show that two spring configurations share one parametrization . \end { abstract } \section { Introduction }'
+after = 'Compact rigs matter because they make the abstract parameters of a model directly measurable . Prior compact rigs typically fix the spring geometry ,'
+
+[[records]]
+id = 'p3'
+kind = 'paragraph'
+aliases = []
+parent = 's1'
+section = 's1'
+
+[records.reading]
+meaning = 'Explain measurability and the fixed-geometry limitation.'
+role = 'gap statement'
+topic_sentence = 'P3S2 (later in paragraph)'
+connection_from_preceding_paragraph = 'Topic handoff from P2.'
+service_point = 'Motivate the routing analogy.'
+
+[records.display]
+identity = '{{anchors}}P3; S1; {{source:0}}; [sentences](#sentences-in-p3)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Compact rigs matter because they make the abstract parameters of a model directly measurable. Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+first = 'Compact rigs matter because they make the abstract parameters of a model directly measurable.'
+last = 'Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+before = '} \section { Introduction } Demonstration rigs compress a physical principle into a bench - top object \cite { smith 2020 demo } .'
+after = 'This paper contributes a compact rig , its static model , an identification procedure , and measured displacement curves . \section { Methods }'
+
+[[records]]
+id = 'p4'
+kind = 'paragraph'
+aliases = []
+parent = 's1'
+section = 's1'
+
+[records.reading]
+meaning = 'Enumerate the contributions.'
+role = 'contribution roadmap'
+topic_sentence = 'P4S1 (only unit)'
+connection_from_preceding_paragraph = 'Topic handoff from P3.'
+service_point = 'Organize the rest of the paper.'
+
+[records.display]
+identity = '{{anchors}}P4; S1; {{source:0}}; [sentences](#sentences-in-p4)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves.'
+first = 'This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves.'
+last = 'This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves.'
+before = '. Prior compact rigs typically fix the spring geometry , which hides the routing analogy exploited here \cite { doe 2021 rig } .'
+after = '\section { Methods } \subsection { Geometry } The rig consists of a carriage of mass $ m $ , two springs of stiffness'
+
+[[records]]
+id = 'p5'
+kind = 'paragraph'
+aliases = []
+parent = 's2.1'
+section = 's2.1'
+
+[records.reading]
+meaning = 'Define rig components.'
+role = 'definition block'
+topic_sentence = 'P5S1 (only unit)'
+connection_from_preceding_paragraph = 'Topic handoff from P4.'
+service_point = 'Supply geometric quantities.'
+
+[records.display]
+identity = '{{anchors}}P5; S2.1; {{source:0}}; [sentences](#sentences-in-p5)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$.'
+first = 'The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$.'
+last = 'The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$.'
+before = 'compact rig , its static model , an identification procedure , and measured displacement curves . \section { Methods } \subsection { Geometry }'
+after = 'The anchor height $ h $ adjusts continuously between $ h _ { \min } $ and $ h _ { \max } $'
+
+[[records]]
+id = 'p6'
+kind = 'paragraph'
+aliases = []
+parent = 's2.1'
+section = 's2.1'
+
+[records.reading]
+meaning = 'Define anchor adjustment and the restoring-force equation.'
+role = 'model setup'
+topic_sentence = 'P6S1 (opening)'
+connection_from_preceding_paragraph = 'Topic handoff from P5.'
+service_point = 'Provide the equilibrium model input.'
+
+[records.display]
+identity = '{{anchors}}P6; S2.1; {{source:0}}; [sentences](#sentences-in-p6)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$. \begin{equation} F(x) = k_1 x + k_2 (h - x), \qquad x \in [0, h] \label{eq:spring} \end{equation} Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions.'
+first = 'The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$.'
+last = 'Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions.'
+before = 'of stiffness $ k _ 1 $ and $ k _ 2 $ , and an anchor rail of height $ h $ .'
+after = '\subsection { Dynamics } Under quasi - static loading the carriage settles where the net force vanishes . \begin { align } x ^'
+label = 'eq:spring'
+
+[[records]]
+id = 'p7'
+kind = 'paragraph'
+aliases = []
+parent = 's2'
+section = 's2'
+
+[records.reading]
+meaning = 'State the quasi-static settle condition.'
+role = 'derivation transition'
+topic_sentence = 'P7S1 (only unit)'
+connection_from_preceding_paragraph = 'Topic handoff from P6.'
+service_point = 'Introduce the settle equations.'
+
+[records.display]
+identity = '{{anchors}}P7; S2; {{source:0}}; [sentences](#sentences-in-p7)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Under quasi-static loading the carriage settles where the net force vanishes.'
+first = 'Under quasi-static loading the carriage settles where the net force vanishes.'
+last = 'Under quasi-static loading the carriage settles where the net force vanishes.'
+before = '{ eq : spring } states that the total restoring force is the sum of the two spring contributions . \subsection { Dynamics }'
+after = '\begin { align } x ^ * & = \frac { k _ 2 } { k _ 1 + k _ 2 }'
+
+[[records]]
+id = 'p8'
+kind = 'paragraph'
+aliases = []
+parent = 's3'
+section = 's3'
+
+[records.reading]
+meaning = 'Introduce the assembled figure.'
+role = 'evidence pointer'
+topic_sentence = 'P8S1 (only unit)'
+connection_from_preceding_paragraph = 'Opens results.'
+service_point = 'Point to F1.'
+
+[records.display]
+identity = '{{anchors}}P8; S3; {{source:0}}; [sentences](#sentences-in-p8)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels.'
+first = 'Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels.'
+last = 'Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels.'
+before = 'F ^ * ) $ . \label { step : return } \end { algorithmic } \end { algorithm } \section { Results }'
+after = '\begin { figure } \centering \includegraphics [ width = 0.45 \textwidth ] { demo - panel - a . png } \includegraphics [ width'
+
+[[records]]
+id = 'p9'
+kind = 'paragraph'
+aliases = []
+parent = 's3'
+section = 's3'
+
+[records.reading]
+meaning = 'State that curves were measured.'
+role = 'evidence'
+topic_sentence = 'P9S1 (only unit)'
+connection_from_preceding_paragraph = 'Topic handoff from P8.'
+service_point = 'Introduce T1 evidence.'
+
+[records.display]
+identity = '{{anchors}}P9; S3; {{source:0}}; [sentences](#sentences-in-p9)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The static displacement curve was measured for both configurations.'
+first = 'The static displacement curve was measured for both configurations.'
+last = 'The static displacement curve was measured for both configurations.'
+before = ': low - anchor configuration . Right : high - anchor configuration . } \label { fig : rig } \end { figure }'
+after = '\begin { table } \centering \begin { tabular } { lcc } \hline Configuration & $ x ^ * $ ( cm ) &'
+
+[[records]]
+id = 'p10'
+kind = 'paragraph'
+aliases = []
+parent = 's3'
+section = 's3'
+
+[records.reading]
+meaning = 'Interpret the measured ratios against the model.'
+role = 'evaluation'
+topic_sentence = 'P10S1 (only unit)'
+connection_from_preceding_paragraph = 'Topic handoff from P9.'
+service_point = 'Bind evidence to E2.'
+
+[records.display]
+identity = '{{anchors}}P10; S3; {{source:0}}; [sentences](#sentences-in-p10)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}.'
+first = 'Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}.'
+last = 'Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}.'
+before = '\caption { Measured settle points and forces for the two anchor configurations . } \label { tab : metrics } \end { table }'
+after = '\section { Conclusion } The compact rig demonstrates that two spring configurations share one parametrization , and the identification procedure recovers it from a'
+
+[[records]]
+id = 'p11'
+kind = 'paragraph'
+aliases = []
+parent = 's4'
+section = 's4'
+
+[records.reading]
+meaning = 'Recap the shared parametrization result.'
+role = 'conclusion'
+topic_sentence = 'P11S1 (only unit)'
+connection_from_preceding_paragraph = 'Topic handoff from P10.'
+service_point = 'Close the argument.'
+
+[records.display]
+identity = '{{anchors}}P11; S4; {{source:0}}; [sentences](#sentences-in-p11)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading.'
+first = 'The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading.'
+last = 'The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading.'
+before = 'neither the settle point nor the force ; the ratio follows \eqref { eq : settle - force } . \section { Conclusion }'
+after = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis . \bibliographystyle { plain } \bibliography { reference } \end { document'
+
+[[records]]
+id = 'p12'
+kind = 'paragraph'
+aliases = []
+parent = 's4'
+section = 's4'
+
+[records.reading]
+meaning = 'State future nonlinear-spring work.'
+role = 'outlook'
+topic_sentence = 'P12S1 (only unit)'
+connection_from_preceding_paragraph = 'Topic handoff from P11.'
+service_point = 'Open next steps.'
+
+[records.display]
+identity = '{{anchors}}P12; S4; {{source:0}}; [sentences](#sentences-in-p12)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis.'
+first = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis.'
+last = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis.'
+before = 'The compact rig demonstrates that two spring configurations share one parametrization , and the identification procedure recovers it from a single scale reading .'
+after = '\bibliographystyle { plain } \bibliography { reference } \end { document }'
+
+[[records]]
+id = 'p1s1'
+kind = 'sentence'
+aliases = []
+parent = 'p1'
+section = 's0'
+
+[records.reading]
+current_wording_equation_markers = 'We describe a compact spring--mass demonstration rig used to exercise structured manuscript analysis.'
+meaning = 'Introduce the rig and purpose.'
+role_method = 'topic / claim'
+sentence_relation = 'Opens the abstract.'
+service_point = '[P1](#p1)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P1S1; {{source:0}}; opening'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'We describe a compact spring--mass demonstration rig used to exercise structured manuscript analysis.'
+first = 'We describe a compact spring--mass demonstration rig used to exercise structured manuscript analysis.'
+last = 'We describe a compact spring--mass demonstration rig used to exercise structured manuscript analysis.'
+before = '- - Mass Demonstration Rig } \author { Demo Authors } \date { 2026 } \begin { document } \maketitle \begin { abstract }'
+after = 'The rig couples a mass carriage with two interchangeable springs and a height - adjustable anchor rail . We report its static displacement curve'
+
+[[records]]
+id = 'p1s2'
+kind = 'sentence'
+aliases = []
+parent = 'p1'
+section = 's0'
+
+[records.reading]
+current_wording_equation_markers = 'The rig couples a mass carriage with two interchangeable springs and a height-adjustable anchor rail.'
+meaning = 'Define the rig assembly.'
+role_method = 'description'
+sentence_relation = 'Expands P1S1.'
+service_point = '[P1](#p1)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P1S2; {{source:0}}; middle'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The rig couples a mass carriage with two interchangeable springs and a height-adjustable anchor rail.'
+first = 'The rig couples a mass carriage with two interchangeable springs and a height-adjustable anchor rail.'
+last = 'The rig couples a mass carriage with two interchangeable springs and a height-adjustable anchor rail.'
+before = 'document } \maketitle \begin { abstract } We describe a compact spring - - mass demonstration rig used to exercise structured manuscript analysis .'
+after = 'We report its static displacement curve and a simple identification procedure , and we show that two spring configurations share one parametrization . \end'
+
+[[records]]
+id = 'p1s3'
+kind = 'sentence'
+aliases = []
+parent = 'p1'
+section = 's0'
+
+[records.reading]
+current_wording_equation_markers = 'We report its static displacement curve and a simple identification procedure, and we show that two spring configurations share one parametrization.'
+meaning = 'Report evidence and the shared parametrization.'
+role_method = 'claim / argument'
+sentence_relation = 'States the contribution.'
+service_point = '[P1](#p1)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P1S3; {{source:0}}; closing'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'We report its static displacement curve and a simple identification procedure, and we show that two spring configurations share one parametrization.'
+first = 'We report its static displacement curve and a simple identification procedure, and we show that two spring configurations share one parametrization.'
+last = 'We report its static displacement curve and a simple identification procedure, and we show that two spring configurations share one parametrization.'
+before = 'to exercise structured manuscript analysis . The rig couples a mass carriage with two interchangeable springs and a height - adjustable anchor rail .'
+after = '\end { abstract } \section { Introduction } Demonstration rigs compress a physical principle into a bench - top object \cite { smith 2020'
+
+[[records]]
+id = 'p2s1'
+kind = 'sentence'
+aliases = []
+parent = 'p2'
+section = 's1'
+
+[records.reading]
+current_wording_equation_markers = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+meaning = 'Define demonstration rigs with citation support.'
+role_method = 'definition / citation'
+sentence_relation = 'Opens the introduction.'
+service_point = '[P2](#p2)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P2S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+first = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+last = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+before = 'a simple identification procedure , and we show that two spring configurations share one parametrization . \end { abstract } \section { Introduction }'
+after = 'Compact rigs matter because they make the abstract parameters of a model directly measurable . Prior compact rigs typically fix the spring geometry ,'
+
+[[records]]
+id = 'p3s1'
+kind = 'sentence'
+aliases = []
+parent = 'p3'
+section = 's1'
+
+[records.reading]
+current_wording_equation_markers = 'Compact rigs matter because they make the abstract parameters of a model directly measurable.'
+meaning = 'Explain the measurability benefit.'
+role_method = 'claim / argument'
+sentence_relation = 'Develops P2S1.'
+service_point = '[P3](#p3)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P3S1; {{source:0}}; opening'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Compact rigs matter because they make the abstract parameters of a model directly measurable.'
+first = 'Compact rigs matter because they make the abstract parameters of a model directly measurable.'
+last = 'Compact rigs matter because they make the abstract parameters of a model directly measurable.'
+before = '} \section { Introduction } Demonstration rigs compress a physical principle into a bench - top object \cite { smith 2020 demo } .'
+after = 'Prior compact rigs typically fix the spring geometry , which hides the routing analogy exploited here \cite { doe 2021 rig } . This'
+
+[[records]]
+id = 'p3s2'
+kind = 'sentence'
+aliases = []
+parent = 'p3'
+section = 's1'
+
+[records.reading]
+current_wording_equation_markers = 'Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+meaning = 'State the fixed-geometry limitation.'
+role_method = 'gap / limitation'
+sentence_relation = 'Qualifies P3S1.'
+service_point = '[P3](#p3)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P3S2; {{source:0}}; closing'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+first = 'Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+last = 'Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+before = 'top object \cite { smith 2020 demo } . Compact rigs matter because they make the abstract parameters of a model directly measurable .'
+after = 'This paper contributes a compact rig , its static model , an identification procedure , and measured displacement curves . \section { Methods }'
+
+[[records]]
+id = 'p4s1'
+kind = 'sentence'
+aliases = []
+parent = 'p4'
+section = 's1'
+
+[records.reading]
+current_wording_equation_markers = 'This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves.'
+meaning = 'Enumerate the contributions.'
+role_method = 'roadmap'
+sentence_relation = 'Answers P3S2.'
+service_point = '[P4](#p4)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P4S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves.'
+first = 'This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves.'
+last = 'This paper contributes a compact rig, its static model, an identification procedure, and measured displacement curves.'
+before = '. Prior compact rigs typically fix the spring geometry , which hides the routing analogy exploited here \cite { doe 2021 rig } .'
+after = '\section { Methods } \subsection { Geometry } The rig consists of a carriage of mass $ m $ , two springs of stiffness'
+
+[[records]]
+id = 'p5s1'
+kind = 'sentence'
+aliases = []
+parent = 'p5'
+section = 's2.1'
+
+[records.reading]
+current_wording_equation_markers = 'The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$.'
+meaning = 'Define the rig components.'
+role_method = 'definition'
+sentence_relation = 'Opens methods.'
+service_point = '[P5](#p5)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P5S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$.'
+first = 'The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$.'
+last = 'The rig consists of a carriage of mass $m$, two springs of stiffness $k_1$ and $k_2$, and an anchor rail of height $h$.'
+before = 'compact rig , its static model , an identification procedure , and measured displacement curves . \section { Methods } \subsection { Geometry }'
+after = 'The anchor height $ h $ adjusts continuously between $ h _ { \min } $ and $ h _ { \max } $'
+
+[[records]]
+id = 'p6s1'
+kind = 'sentence'
+aliases = []
+parent = 'p6'
+section = 's2.1'
+
+[records.reading]
+current_wording_equation_markers = 'The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$.'
+meaning = 'Define the adjustable anchor range.'
+role_method = 'definition'
+sentence_relation = 'Develops P5S1.'
+service_point = '[P6](#p6)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P6S1; {{source:0}}; opening'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$.'
+first = 'The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$.'
+last = 'The anchor height $h$ adjusts continuously between $h_{\min}$ and $h_{\max}$.'
+before = 'of stiffness $ k _ 1 $ and $ k _ 2 $ , and an anchor rail of height $ h $ .'
+after = '\begin { equation } F ( x ) = k _ 1 x + k _ 2 ( h - x ) , \qquad'
+
+[[records]]
+id = 'p6s2'
+kind = 'sentence'
+aliases = []
+parent = 'p6'
+section = 's2.1'
+
+[records.reading]
+current_wording_equation_markers = 'Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions.'
+meaning = 'Interpret E1.'
+role_method = 'derivation / formulas'
+sentence_relation = 'Follows the display.'
+service_point = '[P6](#p6)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P6S2; {{source:0}}; closing'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions.'
+first = 'Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions.'
+last = 'Equation \eqref{eq:spring} states that the total restoring force is the sum of the two spring contributions.'
+before = '( h - x ) , \qquad x \in [ 0 , h ] \label { eq : spring } \end { equation }'
+after = '\subsection { Dynamics } Under quasi - static loading the carriage settles where the net force vanishes . \begin { align } x ^'
+
+[[records]]
+id = 'p7s1'
+kind = 'sentence'
+aliases = []
+parent = 'p7'
+section = 's2'
+
+[records.reading]
+current_wording_equation_markers = 'Under quasi-static loading the carriage settles where the net force vanishes.'
+meaning = 'State the settle condition.'
+role_method = 'derivation transition'
+sentence_relation = 'Transitions to E2.'
+service_point = '[P7](#p7)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P7S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Under quasi-static loading the carriage settles where the net force vanishes.'
+first = 'Under quasi-static loading the carriage settles where the net force vanishes.'
+last = 'Under quasi-static loading the carriage settles where the net force vanishes.'
+before = '{ eq : spring } states that the total restoring force is the sum of the two spring contributions . \subsection { Dynamics }'
+after = '\begin { align } x ^ * & = \frac { k _ 2 } { k _ 1 + k _ 2 }'
+
+[[records]]
+id = 'p8s1'
+kind = 'sentence'
+aliases = []
+parent = 'p8'
+section = 's3'
+
+[records.reading]
+current_wording_equation_markers = 'Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels.'
+meaning = 'Point to the assembled figure.'
+role_method = 'evidence pointer'
+sentence_relation = 'Opens results.'
+service_point = '[P8](#p8)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P8S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels.'
+first = 'Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels.'
+last = 'Figure \ref{fig:rig} shows the assembled rig with its two exchangeable panels.'
+before = 'F ^ * ) $ . \label { step : return } \end { algorithmic } \end { algorithm } \section { Results }'
+after = '\begin { figure } \centering \includegraphics [ width = 0.45 \textwidth ] { demo - panel - a . png } \includegraphics [ width'
+
+[[records]]
+id = 'p9s1'
+kind = 'sentence'
+aliases = []
+parent = 'p9'
+section = 's3'
+
+[records.reading]
+current_wording_equation_markers = 'The static displacement curve was measured for both configurations.'
+meaning = 'State the measurement.'
+role_method = 'evidence'
+sentence_relation = 'Develops P8S1.'
+service_point = '[P9](#p9)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P9S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The static displacement curve was measured for both configurations.'
+first = 'The static displacement curve was measured for both configurations.'
+last = 'The static displacement curve was measured for both configurations.'
+before = ': low - anchor configuration . Right : high - anchor configuration . } \label { fig : rig } \end { figure }'
+after = '\begin { table } \centering \begin { tabular } { lcc } \hline Configuration & $ x ^ * $ ( cm ) &'
+
+[[records]]
+id = 'p10s1'
+kind = 'sentence'
+aliases = []
+parent = 'p10'
+section = 's3'
+
+[records.reading]
+current_wording_equation_markers = 'Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}.'
+meaning = 'Interpret T1 against E2.'
+role_method = 'evaluation'
+sentence_relation = 'Binds evidence to the model.'
+service_point = '[P10](#p10)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P10S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}.'
+first = 'Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}.'
+last = 'Table \ref{tab:metrics} shows that the high-anchor configuration doubles neither the settle point nor the force; the ratio follows \eqref{eq:settle-force}.'
+before = '\caption { Measured settle points and forces for the two anchor configurations . } \label { tab : metrics } \end { table }'
+after = '\section { Conclusion } The compact rig demonstrates that two spring configurations share one parametrization , and the identification procedure recovers it from a'
+
+[[records]]
+id = 'p11s1'
+kind = 'sentence'
+aliases = ['p11s9']
+parent = 'p11'
+section = 's4'
+
+[records.reading]
+current_wording_equation_markers = 'The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading.'
+meaning = 'Recap the result.'
+role_method = 'conclusion'
+sentence_relation = 'Closes the argument.'
+service_point = '[P11](#p11)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P11S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading.'
+first = 'The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading.'
+last = 'The compact rig demonstrates that two spring configurations share one parametrization, and the identification procedure recovers it from a single scale reading.'
+before = 'neither the settle point nor the force ; the ratio follows \eqref { eq : settle - force } . \section { Conclusion }'
+after = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis . \bibliographystyle { plain } \bibliography { reference } \end { document'
+
+[[records]]
+id = 'p12s1'
+kind = 'sentence'
+aliases = []
+parent = 'p12'
+section = 's4'
+
+[records.reading]
+current_wording_equation_markers = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis.'
+meaning = 'State future work.'
+role_method = 'outlook'
+sentence_relation = 'Opens next steps.'
+service_point = '[P12](#p12)'
+check = '—'
+
+[records.display]
+identity = '{{anchors}}P12S1; {{source:0}}; only unit'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis.'
+first = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis.'
+last = 'Future work replaces the linear springs with nonlinear elements to probe hysteresis.'
+before = 'The compact rig demonstrates that two spring configurations share one parametrization , and the identification procedure recovers it from a single scale reading .'
+after = '\bibliographystyle { plain } \bibliography { reference } \end { document }'
+
+[[records]]
+id = 'f1'
+kind = 'figure'
+aliases = []
+parent = 's3'
+section = 's3'
+
+[records.reading]
+original_caption_assets = 'The demonstration rig. Left: low-anchor configuration. Right: high-anchor configuration.; assets: [demo-panel-a.png](<demo-panel-a.png>), [demo-panel-b.png](<demo-panel-b.png>)'
+meaning_type = 'Assembled rig photograph pair; photograph panels'
+role = 'Establish the assembled rig used for demonstrations.'
+introduced_or_explicitly_cited_by = 'P8S1'
+evaluation = 'Panels F1A/F1B carry the two anchor configurations.'
+
+[records.display]
+identity = '{{anchors}}F1; {{source:0}}; S3'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\begin{figure} \centering \includegraphics[width=0.45\textwidth]{demo-panel-a.png} \includegraphics[width=0.45\textwidth]{demo-panel-b.png} \caption{The demonstration rig. Left: low-anchor configuration. Right: high-anchor configuration.} \label{fig:rig} \end{figure}'
+first = '\begin{figure}'
+last = '\end{figure}'
+before = '{ algorithm } \section { Results } Figure \ref { fig : rig } shows the assembled rig with its two exchangeable panels .'
+after = 'The static displacement curve was measured for both configurations . \begin { table } \centering \begin { tabular } { lcc } \hline Configuration'
+label = 'fig:rig'
+
+[[records]]
+id = 'f1a'
+kind = 'panel'
+aliases = []
+parent = 'f1'
+section = 's3'
+
+[records.reading]
+panel_wording = 'Left: low-anchor configuration.'
+role = 'Show the low-anchor configuration.'
+parent_record = '[F1](#f1)'
+
+[records.display]
+identity = '{{anchors}}F1A; [F1](#f1)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\includegraphics[width=0.45\textwidth]{demo-panel-a.png}'
+first = '\includegraphics[width=0.45\textwidth]{demo-panel-a.png}'
+last = '\includegraphics[width=0.45\textwidth]{demo-panel-a.png}'
+before = 'Results } Figure \ref { fig : rig } shows the assembled rig with its two exchangeable panels . \begin { figure } \centering'
+after = '\includegraphics [ width = 0.45 \textwidth ] { demo - panel - b . png } \caption { The demonstration rig . Left :'
+
+[[records]]
+id = 'f1b'
+kind = 'panel'
+aliases = []
+parent = 'f1'
+section = 's3'
+
+[records.reading]
+panel_wording = 'Right: high-anchor configuration.'
+role = 'Show the high-anchor configuration.'
+parent_record = '[F1](#f1)'
+
+[records.display]
+identity = '{{anchors}}F1B; [F1](#f1)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\includegraphics[width=0.45\textwidth]{demo-panel-b.png}'
+first = '\includegraphics[width=0.45\textwidth]{demo-panel-b.png}'
+last = '\includegraphics[width=0.45\textwidth]{demo-panel-b.png}'
+before = 'exchangeable panels . \begin { figure } \centering \includegraphics [ width = 0.45 \textwidth ] { demo - panel - a . png }'
+after = '\caption { The demonstration rig . Left : low - anchor configuration . Right : high - anchor configuration . } \label { fig'
+
+[[records]]
+id = 'e1'
+kind = 'equation'
+aliases = []
+parent = 's2.1'
+section = 's2.1'
+
+[records.reading]
+meaning = 'Total restoring force as sum of spring contributions.'
+role = 'definition'
+symbol_introduction_definition_timing = 'Symbols introduced in P5–P6.'
+introduced_explicitly_referenced_by = 'Introduced: P6S1; references: P6S2 by exact label'
+service_point_check = 'Geometry model; force balance.'
+
+[records.display]
+identity = '{{anchors}}E1; {{source:0}}; eq:spring'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\begin{equation} F(x) = k_1 x + k_2 (h - x), \qquad x \in [0, h] \label{eq:spring} \end{equation}'
+first = '\begin{equation}'
+last = '\end{equation}'
+before = 'anchor height $ h $ adjusts continuously between $ h _ { \min } $ and $ h _ { \max } $ .'
+after = 'Equation \eqref { eq : spring } states that the total restoring force is the sum of the two spring contributions . \subsection {'
+label = 'eq:spring'
+
+[[records]]
+id = 'e2'
+kind = 'equation'
+aliases = []
+parent = 's2'
+section = 's2'
+
+[records.reading]
+meaning = 'Settle point and force in terms of stiffness and height.'
+role = 'derived result'
+symbol_introduction_definition_timing = 'Follows E1; no new symbols.'
+introduced_explicitly_referenced_by = 'References: P10S1 by exact label'
+service_point_check = 'Quasi-static result; drives T1 interpretation.'
+
+[records.display]
+identity = '{{anchors}}E2; {{source:0}}; eq:settle-force'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\begin{align} x^* &= \frac{k_2}{k_1 + k_2} h, \label{eq:settle}\\ F^* &= \frac{k_1 k_2}{k_1 + k_2} h. \label{eq:settle-force} \end{align}'
+first = '\begin{align}'
+last = '\end{align}'
+before = 'of the two spring contributions . \subsection { Dynamics } Under quasi - static loading the carriage settles where the net force vanishes .'
+after = '\begin { definition } The \emph { settle point } of the rig is the unique carriage position satisfying \eqref { eq : settle'
+label = 'eq:settle-force'
+
+[[records]]
+id = 'ec1'
+kind = 'component'
+aliases = []
+parent = 'e2'
+section = 's2'
+
+[records.reading]
+context = 'Force component of the settle pair.'
+parent_record = '[E2](#e2)'
+
+[records.display]
+identity = '{{anchors}}EC1; [E2](#e2)'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'F^* &= \frac{k_1 k_2}{k_1 + k_2} h. \label{eq:settle-force}'
+first = 'F^* &= \frac{k_1 k_2}{k_1 + k_2} h. \label{eq:settle-force}'
+last = 'F^* &= \frac{k_1 k_2}{k_1 + k_2} h. \label{eq:settle-force}'
+before = '\frac { k _ 2 } { k _ 1 + k _ 2 } h , \label { eq : settle } \\'
+after = '\end { align } \begin { definition } The \emph { settle point } of the rig is the unique carriage position satisfying \eqref'
+label = 'eq:settle-force'
+
+[[records]]
+id = 't1'
+kind = 'table'
+aliases = []
+parent = 's3'
+section = 's3'
+
+[records.reading]
+content = 'Measured settle points and forces for two anchor configurations.'
+structure = 'Header row Configuration/x*/F*; two data rows; units in headers.'
+role = 'Report measured evidence.'
+evaluation = 'Ratios follow E2; no repeats needed.'
+
+[records.display]
+identity = '{{anchors}}T1; {{source:0}}; tab:metrics'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\begin{table} \centering \begin{tabular}{lcc} \hline Configuration & $x^*$ (cm) & $F^*$ (N) \\ \hline Low anchor & 4.2 & 0.83 \\ High anchor & 7.1 & 1.42 \\ \hline \end{tabular} \caption{Measured settle points and forces for the two anchor configurations.} \label{tab:metrics} \end{table}'
+first = '\begin{table}'
+last = '\end{table}'
+before = 'anchor configuration . } \label { fig : rig } \end { figure } The static displacement curve was measured for both configurations .'
+after = 'Table \ref { tab : metrics } shows that the high - anchor configuration doubles neither the settle point nor the force ; the'
+label = 'tab:metrics'
+
+[[records]]
+id = 'a1'
+kind = 'algorithm'
+aliases = []
+parent = 's2'
+section = 's2'
+
+[records.reading]
+textual_check = 'Three-step settle-point identification.'
+role = 'procedure'
+evaluation = 'Steps cover read, compute, return.'
+
+[records.display]
+identity = '{{anchors}}A1; {{source:0}}'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\begin{algorithm} \caption{Settle-point identification} \begin{algorithmic} \STATE Set the anchor height $h$ and read the carriage scale. \label{step:read} \STATE Compute $x^*$ from \eqref{eq:settle}. \label{step:compute} \STATE Return $(x^*, F^*)$. \label{step:return} \end{algorithmic} \end{algorithm}'
+first = '\begin{algorithm}'
+last = '\end{algorithm}'
+before = ', h _ { \max } ] $ admits exactly one settle point . \label { prop : unique } \end { property }'
+after = '\section { Results } Figure \ref { fig : rig } shows the assembled rig with its two exchangeable panels . \begin { figure'
+label = 'step:return'
+
+[[records]]
+id = 'a1l1'
+kind = 'algorithm_step'
+aliases = []
+parent = 'a1'
+section = 's2'
+
+[records.reading]
+command_original_instruction = 'STATE: Set the anchor height $h$ and read the carriage scale.'
+meaning = 'Read the anchor state.'
+parent_check = '[A1](#a1)'
+
+[records.display]
+identity = '{{anchors}}A1L1; {{source:0}}'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\STATE Set the anchor height $h$ and read the carriage scale. \label{step:read}'
+first = '\STATE Set the anchor height $h$ and read the carriage scale. \label{step:read}'
+last = '\STATE Set the anchor height $h$ and read the carriage scale. \label{step:read}'
+before = '{ prop : unique } \end { property } \begin { algorithm } \caption { Settle - point identification } \begin { algorithmic }'
+after = '\STATE Compute $ x ^ * $ from \eqref { eq : settle } . \label { step : compute } \STATE Return $'
+label = 'step:read'
+
+[[records]]
+id = 'a1l2'
+kind = 'algorithm_step'
+aliases = []
+parent = 'a1'
+section = 's2'
+
+[records.reading]
+command_original_instruction = 'STATE: Compute $x^*$ from (eq:settle).'
+meaning = 'Compute the settle point.'
+parent_check = '[A1](#a1)'
+
+[records.display]
+identity = '{{anchors}}A1L2; {{source:0}}'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\STATE Compute $x^*$ from \eqref{eq:settle}. \label{step:compute}'
+first = '\STATE Compute $x^*$ from \eqref{eq:settle}. \label{step:compute}'
+last = '\STATE Compute $x^*$ from \eqref{eq:settle}. \label{step:compute}'
+before = '\begin { algorithmic } \STATE Set the anchor height $ h $ and read the carriage scale . \label { step : read }'
+after = '\STATE Return $ ( x ^ * , F ^ * ) $ . \label { step : return } \end { algorithmic }'
+label = 'step:compute'
+
+[[records]]
+id = 'a1l3'
+kind = 'algorithm_step'
+aliases = []
+parent = 'a1'
+section = 's2'
+
+[records.reading]
+command_original_instruction = 'STATE: Return $(x^*, F^*)$.'
+meaning = 'Return the result pair.'
+parent_check = '[A1](#a1)'
+
+[records.display]
+identity = '{{anchors}}A1L3; {{source:0}}'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\STATE Return $(x^*, F^*)$. \label{step:return}'
+first = '\STATE Return $(x^*, F^*)$. \label{step:return}'
+last = '\STATE Return $(x^*, F^*)$. \label{step:return}'
+before = ': read } \STATE Compute $ x ^ * $ from \eqref { eq : settle } . \label { step : compute }'
+after = '\end { algorithmic } \end { algorithm } \section { Results } Figure \ref { fig : rig } shows the assembled rig with'
+label = 'step:return'
+
+[[records]]
+id = 'd1'
+kind = 'definition'
+aliases = []
+parent = 's2'
+section = 's2'
+
+[records.reading]
+original_statement = 'The settle point of the rig is the unique carriage position satisfying (eq:settle).'
+role_prose_owner = 'Settle-point definition; P7S1'
+evaluation = 'Uniqueness follows from linearity.'
+
+[records.display]
+identity = '{{anchors}}D1; {{source:0}}; def:settle'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\begin{definition} The \emph{settle point} of the rig is the unique carriage position satisfying \eqref{eq:settle}. \label{def:settle} \end{definition}'
+first = '\begin{definition}'
+last = '\end{definition}'
+before = '} { k _ 1 + k _ 2 } h . \label { eq : settle - force } \end { align }'
+after = '\begin { property } Every anchor height $ h \in [ h _ { \min } , h _ { \max } ] $'
+label = 'def:settle'
+
+[[records]]
+id = 'r1'
+kind = 'property'
+aliases = []
+parent = 's2'
+section = 's2'
+
+[records.reading]
+original_statement = 'Every anchor height admits exactly one settle point.'
+role_prose_owner = 'Uniqueness property; P7S1'
+evaluation = 'Follows from D1 and monotonic stiffness.'
+
+[records.display]
+identity = '{{anchors}}R1; {{source:0}}; prop:unique'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = '\begin{property} Every anchor height $h \in [h_{\min}, h_{\max}]$ admits exactly one settle point. \label{prop:unique} \end{property}'
+first = '\begin{property}'
+last = '\end{property}'
+before = 'rig is the unique carriage position satisfying \eqref { eq : settle } . \label { def : settle } \end { definition }'
+after = '\begin { algorithm } \caption { Settle - point identification } \begin { algorithmic } \STATE Set the anchor height $ h $ and'
+label = 'prop:unique'
+
+[[records]]
+id = 'c1'
+kind = 'citation'
+aliases = []
+
+[records.reading]
+source_citekey = 'smith2020demo'
+identity_status = 'Demo bibliography identity matched.'
+occurrence_records = '[CO1](#co1)'
+
+[records.display]
+identity = '{{anchors}}C1'
+
+[[records.sources]]
+file = 'reference.bib'
+kind = 'bibtex'
+text = '@article{smith2020demo, title = {Demonstration Rigs in Mechanics Teaching}, author = {Smith, A.}, journal = {Journal of Demo Science}, year = {2020}, volume = {12}, pages = {1--9} }'
+first = '@article{smith2020demo,'
+last = '}'
+before = ''
+after = '@ book { doe 2021 rig , title = { Compact Rigs : A Survey } , author = { Doe , B .'
+citekey = 'smith2020demo'
+
+[[records]]
+id = 'c2'
+kind = 'citation'
+aliases = []
+
+[records.reading]
+source_citekey = 'doe2021rig'
+identity_status = 'Demo bibliography identity matched.'
+occurrence_records = '[CO2](#co2)'
+
+[records.display]
+identity = '{{anchors}}C2'
+
+[[records.sources]]
+file = 'reference.bib'
+kind = 'bibtex'
+text = '@book{doe2021rig, title = {Compact Rigs: A Survey}, author = {Doe, B.}, publisher = {Demo Press}, year = {2021} }'
+first = '@book{doe2021rig,'
+last = '}'
+before = 'Science } , year = { 2020 } , volume = { 12 } , pages = { 1 - - 9 } }'
+after = ''
+citekey = 'doe2021rig'
+
+[[records]]
+id = 'co1'
+kind = 'citation_occurrence'
+aliases = []
+parent = 'p2s1'
+section = 's1'
+
+[records.reading]
+work_record = '[C1](#c1)'
+sentence_record_source = '[P2S1](#p2s1); {{source:0}}'
+
+[records.display]
+identity = '{{anchors}}CO1'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+first = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+last = 'Demonstration rigs compress a physical principle into a bench-top object \cite{smith2020demo}.'
+before = 'a simple identification procedure , and we show that two spring configurations share one parametrization . \end { abstract } \section { Introduction }'
+after = 'Compact rigs matter because they make the abstract parameters of a model directly measurable . Prior compact rigs typically fix the spring geometry ,'
+
+[[records]]
+id = 'co2'
+kind = 'citation_occurrence'
+aliases = []
+parent = 'p3s2'
+section = 's1'
+
+[records.reading]
+work_record = '[C2](#c2)'
+sentence_record_source = '[P3S2](#p3s2); {{source:0}}'
+
+[records.display]
+identity = '{{anchors}}CO2'
+
+[[records.sources]]
+file = 'main.tex'
+kind = 'span'
+text = 'Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+first = 'Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+last = 'Prior compact rigs typically fix the spring geometry, which hides the routing analogy exploited here \cite{doe2021rig}.'
+before = 'top object \cite { smith 2020 demo } . Compact rigs matter because they make the abstract parameters of a model directly measurable .'
+after = 'This paper contributes a compact rig , its static model , an identification procedure , and measured displacement curves . \section { Methods }'
+
+[[records]]
+id = 'DL:P01-01'
+kind = 'annotation'
+aliases = []
+
+[records.reading]
+original_dl_comment = '[DL:P01-01](<demo handwritten comments.md#page-1>)'
+current_manuscript_records = '[M1](#m1), [P1S1](#p1s1)'
+
+[[records]]
+id = 'priority:language_and_presentation'
+kind = 'priority'
+aliases = []
+
+[records.reading]
+priority = 'Language and presentation'
+ledger_evidence = 'F1; T1'
+work_to_do = 'Polish panel captions and table wording.'
