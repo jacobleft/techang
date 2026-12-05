@@ -26,7 +26,7 @@ import tomllib
 from typing import Any
 
 DEFAULT_LEDGER: str | None = None  # auto-detect the single *.ledger.toml in the project
-NOTICE_TEMPLATE = '<!-- Generated from {name} by scripts/ledger.py. Edit the TOML, then run: python3 scripts/ledger.py sync -->\n\n'
+NOTICE_TEMPLATE = '<!-- Generated from {name} by zhongxue-yuwen. Edit the TOML and run the ledger tool\'s sync command. -->\n\n'
 ANCHOR = re.compile(r'<a id="([^"]+)"></a>')
 PLAIN_RANGE = re.compile(r'(?<![\w\[])L(\d+)–(\d+)')
 
@@ -664,7 +664,11 @@ def render(data: dict[str, Any], index: Index, notice: bool = True,
     state = index.build()
     tables = {t['id']: t for t in data['view']['tables']}
     counts = index.word_counts()
-    total = sum(value or 0 for value in counts.values())
+    # A section already includes its subsections. Count each top-level body once,
+    # using hierarchy rather than manuscript-specific section IDs.
+    total = sum(value or 0 for identifier, value in counts.items()
+                if not (parent := index.records[identifier].get('parent'))
+                or index.records[index.key(parent)]['kind'] != 'section')
     output: list[str] = [NOTICE_TEMPLATE.format(name=ledger_name)] if notice else []
     if any(value is None for value in counts.values()):
         output.append('> **Word estimates:** TeXcount is unavailable or a section is unresolved; imported estimates are retained for those sections.\n\n')

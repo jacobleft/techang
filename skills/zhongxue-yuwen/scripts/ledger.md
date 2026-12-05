@@ -29,6 +29,8 @@ Optional `records.writing_plan` and `records.draft_audit` tables support the ski
 
 Selectors resolve through whitespace-normalized LaTeX tokens, parent scopes, existing labels, BibTeX keys, stable boundaries, and surrounding context. Selector `first`/`last` default to `text` for single-span units. A per-kind reading-field whitelist warns (never fails) on nonstandard fields to catch schema drift.
 
+Section word percentages use top-level section totals; subsection counts are already included in their parents and do not enlarge the denominator. Imported estimates remain frozen evidence and may differ from current TeXcount results.
+
 ## Revising source and analysis
 
 1. Inspect records by ID, revise the manuscript, and run `sync` (or `watch`). Comment-only edits and line wrapping move links without changing analytical data.
